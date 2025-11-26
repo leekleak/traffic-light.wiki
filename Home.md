@@ -1,3 +1,3 @@
 Welcome to the Traffic Light wiki!
 
-- [Permission Comparison](/leekleak/traffic-light/wiki/Permission-Comparison)
+Use the table in the sidebar to navigate between pages.
