@@ -1,3 +1,4 @@
+## Comparison table
 | Permission | Traffic Light | Internet Speed Meter |
 | --- | :---: | :---: |
 | `android.permission.DUMP` | X | X |
