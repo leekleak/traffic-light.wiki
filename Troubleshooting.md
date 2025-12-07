@@ -18,4 +18,7 @@ Steps:
 
 5. Select "Allow restricted settings".
 <img width="400px" src="https://github.com/user-attachments/assets/e922ccf7-fa04-4bfe-958d-cee62c53a3f9">
+<br><br>
 
+6. Go back and the option should work again.
+<img width="400px" src="https://github.com/user-attachments/assets/823e5d7e-5a22-4465-81f0-a27f308c85e0">
