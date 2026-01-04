@@ -7,8 +7,6 @@
 | `android.permission.QUERY_ALL_PACKAGES` | ✅ | ❌ | ✅ |
 | `android.permission.FOREGROUND_SERVICE` | ✅ | ✅ | ✅ |
 | `android.permission.FOREGROUND_SERVICE_SPECIAL_USE` | ✅ | ✅ | ✅ |
-| `android.permission.VIBRATE` | ✅ | ❌ | ❌ |
-| `android.permission.REQUEST_IGNORE_BATTERY_OPTIMIZATIONS` | ✅ | ❌ | ❌ |
 | `android.permission.INTERNET` | ❌ | ✅ | ✅ |
 | `android.permission.ACCESS_NETWORK_STATE` | ❌ | ✅ | ✅ |
 | `android.permission.CHANGE_WIFI_STATE` | ❌ | ❌ | ✅ |
