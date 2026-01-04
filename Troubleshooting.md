@@ -8,7 +8,7 @@ Steps:
 <img width="400px" src="https://github.com/user-attachments/assets/2c9572ef-c53e-4098-986b-d5e1d04e1d87">
 <br><br>
 
-3. Press the app icon to enter settings.
+3. Press the app icon to enter settings. If this doesn't work, navigate to app settings manually.
 <img width="400px" src="https://github.com/user-attachments/assets/0be37c48-fe59-4d68-b1fa-8faed7cc1c1e">
 <br><br>
 
