@@ -2,11 +2,11 @@
 | Permission | Traffic Light | Internet Speed Meter | Glasswire |
 | :--- | :---: | :---: | :---: |
 | `android.permission.POST_NOTIFICATIONS` | ✅ | ✅ | ✅ |
-| `android.permission.PACKAGE_USAGE_STATS` | ✅ | ❌ | ✅ |
 | `android.permission.RECEIVE_BOOT_COMPLETED` | ✅ | ✅ | ✅ |
-| `android.permission.QUERY_ALL_PACKAGES` | ✅ | ❌ | ✅ |
 | `android.permission.FOREGROUND_SERVICE` | ✅ | ✅ | ✅ |
 | `android.permission.FOREGROUND_SERVICE_SPECIAL_USE` | ✅ | ✅ | ✅ |
+| `android.permission.PACKAGE_USAGE_STATS` | ✅ | ❌ | ✅ |
+| `android.permission.QUERY_ALL_PACKAGES` | ✅ | ❌ | ✅ |
 | `android.permission.INTERNET` | ❌ | ✅ | ✅ |
 | `android.permission.ACCESS_NETWORK_STATE` | ❌ | ✅ | ✅ |
 | `android.permission.CHANGE_WIFI_STATE` | ❌ | ❌ | ✅ |
