@@ -11,6 +11,7 @@
 6. Once you're done and Traffic Light has crashed, go back to LogFox and check the "Crashes" tab. Traffic Light should be there. Open the last crash and attach the long paragraph of text to your issue.
 
 If LogFox did not capture the crash:
+
 7. Go to LogFox and start a recording.
 8. Recreate the crash again.
 9. Finally, go back to LogFox, save the recording as a file and attach it to your issue.
