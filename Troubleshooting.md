@@ -1,3 +1,6 @@
+# Troubleshooting
+Hopefully your issue is known and fixable. In that case, you'll find steps on how to fix it in this page. Otherwise look through open issues and if none match your description, create a new one.
+
 ## Usage data access denied
 Steps:
 1. Despite the button being greyed out, you should still press it as doing that unlocks a secret setting.
@@ -22,3 +25,8 @@ Steps:
 
 6. Go back and the option should work again.
 <img width="400px" src="https://github.com/user-attachments/assets/823e5d7e-5a22-4465-81f0-a27f308c85e0">
+
+## Live notification doesn't show up on the toolbar
+1. If you haven't done that already, enable your phone's developer options menu.
+2. Enter developer options.
+3. Find and enable "Live notifications for all apps" setting.
