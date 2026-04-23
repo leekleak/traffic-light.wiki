@@ -1,6 +1,6 @@
-# Troubleshooting
 Hopefully your issue is known and fixable. In that case, you'll find steps on how to fix it in this page. Otherwise look through open issues and if none match your description, create a new one.
 
+# General
 ## Usage data access denied
 Steps:
 1. Despite the button being greyed out, you should still press it as doing that unlocks a secret setting.
@@ -26,7 +26,18 @@ Steps:
 6. Go back and the option should work again.
 <img width="400px" src="https://github.com/user-attachments/assets/823e5d7e-5a22-4465-81f0-a27f308c85e0">
 
-## Live notification doesn't show up on the toolbar
+# Notifications
+## Enable NowBar support (Samsung)
 1. If you haven't done that already, enable your phone's developer options menu.
 2. Enter developer options.
 3. Find and enable "Live notifications for all apps" setting.
+<img width="400" alt="Screenshot_20260423_215344_Settings" src="https://github.com/user-attachments/assets/500670fc-fa0f-4118-b1d1-f72d5090c993" />
+
+## Notification stops working after some time
+Ensure that you have battery optimization disable for Traffic Light.
+Otherwise check out https://dontkillmyapp.com/ on tips and tricks that may help with your specific device
+
+## Stop notifications from being grouped (Android 16)
+Unfortunately Google has not provided a way for developers to opt out of this behavior and it is not possible to stop it from happening. Alternatively you can enable live notification for all notifications and switch between them if your system supports that.
+
+
