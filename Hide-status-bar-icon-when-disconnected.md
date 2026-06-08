@@ -1,4 +1,4 @@
-# Steps
+# Steps (Before 3.0)
 
 1. Enter advanced notification settings. ![](https://github.com/user-attachments/assets/3752472c-1726-49f5-8297-b12c0353265c)
 2. Open "Disconnected from network" channel setting. ![](https://github.com/user-attachments/assets/62fd62bf-6863-46a3-868f-94ecf9b3f4aa)
