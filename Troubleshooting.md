@@ -41,3 +41,19 @@ Otherwise check out https://dontkillmyapp.com/ on tips and tricks that may help 
 Unfortunately Google has not provided a way for developers to opt out of this behavior and it is not possible to stop it from happening. Alternatively you can enable live notification for all notifications and switch between them if your system supports that.
 
 
+## Notification doesn't get silenced
+
+1. Open the notifications for Traffic Light:
+<img width="400" src="https://github.com/user-attachments/assets/f20a359f-19a1-4989-9443-5b439623056f"/>
+
+2. Open notification categories
+<img width="400" src="https://github.com/user-attachments/assets/4ced3400-c2e2-4486-b447-4718bf530297"/>
+
+3. Open "Persistent Notification (Silent)"
+<img width="400" src="https://github.com/user-attachments/assets/07372146-f111-4421-9f2f-59c1065409da"/>
+
+4. Set the channel to be minimized. 
+
+<img width="400" src="https://github.com/user-attachments/assets/64350ed0-fa93-4b92-b43f-f0ce1b98fb0f"/>
+
+
