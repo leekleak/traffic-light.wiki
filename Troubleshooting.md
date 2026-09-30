@@ -7,7 +7,7 @@ Hopefully your issue is known and fixable. In that case, you'll find steps on ho
 Steps:
 
 <table>
-<tr>
+<tr valign="top">
 <td width="50%">
 
 **1.** Despite the button being greyed out, you should still press it as doing that unlocks a secret setting.
@@ -23,7 +23,7 @@ Steps:
 
 </td>
 </tr>
-<tr>
+<tr valign="top">
 <td width="50%">
 
 **3.** Press the app icon to enter settings. If this doesn't work, navigate to app settings manually.
@@ -39,7 +39,7 @@ Steps:
 
 </td>
 </tr>
-<tr>
+<tr valign="top">
 <td width="50%">
 
 **5.** Select "Allow restricted settings".
@@ -62,7 +62,7 @@ Steps:
 ### Enable NowBar support (Samsung)
 
 <table>
-<tr>
+<tr valign="top">
 <td width="50%">
 
 **1.** If you haven't done that already, enable your phone's developer options menu.
@@ -91,33 +91,17 @@ Unfortunately Google has not provided a way for developers to opt out of this be
 ### Notification doesn't get silenced
 
 <table>
-<tr>
+<tr valign="top">
 <td width="50%">
 
-**1.** Open the notifications for Traffic Light:
+**1.** Open silent notification channel settings.
 
-<img width="400" src="https://github.com/user-attachments/assets/f20a359f-19a1-4989-9443-5b439623056f">
+<img width="400" src="https://github.com/user-attachments/assets/c0effab2-1529-43de-90d8-9caf67727994"/>
 
 </td>
 <td width="50%">
 
-**2.** Open notification categories.
-
-<img width="400" src="https://github.com/user-attachments/assets/4ced3400-c2e2-4486-b447-4718bf530297">
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-**3.** Open "Persistent Notification (Silent)".
-
-<img width="400" src="https://github.com/user-attachments/assets/07372146-f111-4421-9f2f-59c1065409da">
-
-</td>
-<td width="50%">
-
-**4.** Set the channel to be minimized.
+**2.** Set the channel to be silent and minimized.
 
 <img width="400" src="https://github.com/user-attachments/assets/64350ed0-fa93-4b92-b43f-f0ce1b98fb0f">
 
